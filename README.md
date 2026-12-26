@@ -1,4 +1,4 @@
-# Hi, I'm Alok Sharma 👋
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=32&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Alok+Sharma+%F0%9F%91%8B;Welcome+to+my+GitHub+Profile!)](https://git.io/typing-svg)
 
 ### Software Developer | Backend Engineering | Full-Stack Development | AI Enthusiast
 
