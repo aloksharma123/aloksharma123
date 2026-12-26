@@ -10,8 +10,6 @@
 
 
 
-### Software Developer | Backend Engineering | Full-Stack Development | AI Enthusiast
-
 I'm a developer passionate about building practical software applications, designing backend systems, working with databases, and exploring artificial intelligence.
 
 I enjoy learning how software works under the hood, understanding system architecture, and turning ideas into functional applications.
