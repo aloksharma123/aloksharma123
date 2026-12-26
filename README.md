@@ -1,10 +1,17 @@
+![ALOK](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=ALOK.exe&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20WITH%20CODE&descAlignY=58&descSize=18)
+
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=00F5FF&center=true&vCenter=true&width=850&height=100&lines=Hi%2C+I'm+Alok+Sharma+%F0%9F%91%8B;Building+Scalable+Systems;Java+%7C+Python+%7C+React+%7C+PostgreSQL;Turning+Ideas+Into+Working+Software;Backend+Engineering+%2B+AI+%2B+Full+Stack)
+
+### Software Developer | Backend Engineering | Full-Stack Development | AI Enthusiast
+
+![Status](https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-00F5FF?style=for-the-badge&logo=github&logoColor=black)
+![Mindset](https://img.shields.io/badge/MINDSET-ENGINEER%20%2B%20BUILDER-8A2BE2?style=for-the-badge)
+
+---
+
+---
 
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=00F5FF&center=true&vCenter=true&width=850&height=100&lines=Hi%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=23\&duration=2500\&pause=900\&color=00F5FF\&center=true\&vCenter=true\&width=850\&height=100\&lines=Hi%2C+I)'m+Alok+Sharma+%F0%9F%91%8B;root%40alok%3A\~%24+Building+Scalable+Systems;Java+%7C+Python+%7C+React+%7C+PostgreSQL;Turning+Ideas+Into+Working+Software;Backend+Engineering+%2B+AI+%2B+Full+Stack" alt="Typing SVG" /> \</p>
-
-\<p align="center">   \<code>root\@alok:\~$ whoami\</code>\<br/>   \<strong>Software Developer | Backend Engineering | Full-Stack Development | AI Enthusiast\</strong> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-00F5FF?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/STATUS-ALWAYS_BUILDING-00F5FF?style=for-the-badge\&logo=github\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/MINDSET-ENGINEER%20%2B%20BUILDER-8A2BE2?style=for-the-badge](https://img.shields.io/badge/MINDSET-ENGINEER%20%2B%20BUILDER-8A2BE2?style=for-the-badge)" /> \</p>
 
 ---
 
